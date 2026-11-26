@@ -34,6 +34,25 @@
   font-size: 0.85rem;
   color: var(--texto-3);
 }
+.comoTestar {
+  margin-left: auto;
+  min-height: 36px;
+  border: 1px solid var(--linha-forte);
+  background: var(--placa);
+  color: var(--texto);
+  font-size: 0.8rem;
+  font-weight: 600;
+  padding: 0.3rem 0.8rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.comoTestar:hover {
+  border-color: var(--destaque);
+  color: var(--destaque);
+}
+.comoTestar + .autor {
+  margin-left: 0;
+}
 .autor {
   margin-left: auto;
   font-size: 0.78rem;
