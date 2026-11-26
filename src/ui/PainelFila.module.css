@@ -1,0 +1,81 @@
+.painel {
+  border-top: 1px dashed var(--linha-forte);
+  padding-top: 1.25rem;
+  display: grid;
+  gap: 0.6rem;
+}
+.cabeca {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.painel h2 {
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--texto-3);
+}
+.subtitulo {
+  margin-top: 0.75rem;
+}
+.vazio {
+  font-size: 0.88rem;
+  color: var(--texto-3);
+}
+.lista {
+  list-style: none;
+  display: grid;
+  gap: 0.35rem;
+  font-size: 0.82rem;
+}
+.lista li {
+  display: grid;
+  grid-template-columns: 3.5rem minmax(0, 10rem) 1fr;
+  gap: 0.6rem;
+  align-items: baseline;
+  padding: 0.45rem 0.7rem;
+  border-radius: 8px;
+  background: var(--placa);
+  border: 1px solid var(--linha);
+}
+.tipo {
+  font-family: var(--mono);
+  font-size: 0.75rem;
+  color: var(--texto-3);
+}
+.nome {
+  font-weight: 600;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.estado {
+  color: var(--texto-2);
+}
+.lista li.tentando {
+  border-color: #f0c36d;
+}
+.lista li.recusada {
+  border-color: var(--problema);
+}
+.recusada .estado {
+  color: var(--problema);
+}
+.recomecar {
+  justify-self: start;
+  min-height: 44px;
+  margin-top: 0.25rem;
+  border: 0;
+  background: none;
+  color: var(--texto-3);
+  font-size: 0.8rem;
+  text-decoration: underline;
+}
+@media (max-width: 560px) {
+  .lista li {
+    grid-template-columns: 3rem 1fr;
+  }
+  .estado {
+    grid-column: 1 / -1;
+  }
+}

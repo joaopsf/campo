@@ -1,0 +1,129 @@
+.item {
+  padding: 0.9rem 1rem;
+  border-left: 4px solid var(--linha);
+}
+.item.ok {
+  border-left-color: var(--ok);
+}
+.item.problema {
+  border-left-color: var(--problema);
+}
+.item.na {
+  border-left-color: var(--na);
+}
+.grupo {
+  border: 0;
+  display: grid;
+  gap: 0.7rem;
+  min-width: 0;
+}
+.texto {
+  display: flex;
+  gap: 0.6rem;
+  font-weight: 600;
+  padding: 0;
+}
+.numero {
+  flex: none;
+  display: inline-grid;
+  place-items: center;
+  width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 50%;
+  background: var(--na-suave);
+  font-size: 0.78rem;
+  color: var(--texto-2);
+}
+.opcoes {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 0.4rem;
+}
+.opcao {
+  position: relative;
+  display: grid;
+  place-items: center;
+  min-height: 44px;
+  padding: 0 0.4rem;
+  border: 1px solid var(--linha-forte);
+  border-radius: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-align: center;
+  cursor: pointer;
+  user-select: none;
+}
+.opcao input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+.opcao:has(input:focus-visible) {
+  outline: 3px solid var(--destaque);
+  outline-offset: 2px;
+}
+.op-ok:has(input:checked) {
+  background: var(--ok);
+  border-color: var(--ok);
+  color: #fff;
+}
+.op-problema:has(input:checked) {
+  background: var(--problema);
+  border-color: var(--problema);
+  color: #fff;
+}
+.op-na:has(input:checked) {
+  background: var(--na);
+  border-color: var(--na);
+  color: #fff;
+}
+.grupo:disabled .opcao {
+  cursor: default;
+}
+.grupo:disabled .opcao:not(:has(input:checked)) {
+  opacity: 0.45;
+}
+.detalhe textarea {
+  resize: vertical;
+}
+.fotos {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  align-items: center;
+}
+.adicionar {
+  cursor: pointer;
+}
+.miniatura {
+  position: relative;
+  width: 72px;
+  height: 72px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: var(--na-suave);
+}
+.miniatura img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+.carregando {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.remover {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  border: 0;
+  background: rgba(0, 0, 0, 0.65);
+  color: #fff;
+  font-size: 1rem;
+  line-height: 1;
+}

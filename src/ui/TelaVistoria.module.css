@@ -1,0 +1,91 @@
+.tela {
+  display: grid;
+  gap: 1rem;
+}
+.voltar {
+  justify-self: start;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  color: var(--texto-2);
+}
+.voltar:hover {
+  color: var(--destaque);
+}
+.cabeca {
+  padding: 1rem;
+  display: grid;
+  gap: 0.8rem;
+}
+.linha {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+}
+.versao {
+  font-size: 0.75rem;
+  color: var(--texto-3);
+  font-family: var(--mono);
+}
+.progresso {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  font-size: 0.85rem;
+  color: var(--texto-2);
+}
+.barra {
+  flex: 1;
+  height: 8px;
+  border: 0;
+  border-radius: 999px;
+  background: var(--na-suave);
+  overflow: hidden;
+  appearance: none;
+}
+.barra::-webkit-progress-bar {
+  background: var(--na-suave);
+}
+.barra::-webkit-progress-value {
+  background: var(--destaque);
+  border-radius: 999px;
+  transition: width 0.3s;
+}
+.barra::-moz-progress-bar {
+  background: var(--destaque);
+  border-radius: 999px;
+}
+.problemas {
+  color: var(--problema);
+}
+.concluida {
+  padding: 0.75rem 1rem;
+  border-radius: var(--raio);
+  background: var(--ok-suave);
+  color: var(--ok);
+  font-weight: 600;
+}
+.itens {
+  list-style: none;
+  display: grid;
+  gap: 0.6rem;
+}
+.rodape {
+  position: sticky;
+  bottom: 0;
+  display: grid;
+  gap: 0.6rem;
+  padding: 0.9rem 0 calc(0.9rem + env(safe-area-inset-bottom));
+  background: linear-gradient(transparent, var(--fundo) 30%);
+}
+.faltam {
+  list-style: none;
+  padding: 0.75rem 1rem;
+  border-radius: var(--raio);
+  background: var(--problema-suave);
+  color: var(--problema);
+  font-size: 0.88rem;
+  display: grid;
+  gap: 0.2rem;
+}

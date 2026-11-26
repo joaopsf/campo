@@ -1,0 +1,52 @@
+.topo {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(244, 242, 238, 0.92);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid var(--linha);
+}
+.topo .conteudo {
+  padding-top: 0.75rem;
+  padding-bottom: 0.75rem;
+  display: grid;
+  gap: 0.6rem;
+}
+.conteudo {
+  width: min(760px, 100%);
+  margin: 0 auto;
+  padding: 1.25rem 1rem 2rem;
+}
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-weight: 800;
+  font-size: 1.15rem;
+  text-decoration: none;
+}
+.descricao {
+  font-size: 0.85rem;
+  color: var(--texto-3);
+}
+.autor {
+  margin-left: auto;
+  font-size: 0.78rem;
+  color: var(--texto-3);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.autor:hover {
+  color: var(--destaque);
+}
+@media (max-width: 560px) {
+  .descricao,
+  .autor {
+    display: none;
+  }
+}

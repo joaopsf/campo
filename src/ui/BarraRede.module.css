@@ -1,0 +1,69 @@
+.barra {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  align-items: center;
+  justify-content: space-between;
+}
+.selo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  padding: 0.3rem 0.75rem;
+  border-radius: 999px;
+}
+.ponto {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: currentColor;
+}
+.online {
+  background: var(--ok-suave);
+  color: var(--ok);
+}
+.instavel {
+  background: #fff4db;
+  color: #9a6700;
+}
+.offline {
+  background: var(--problema-suave);
+  color: var(--problema);
+}
+.contagem {
+  font-weight: 500;
+}
+.simular {
+  border: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.82rem;
+}
+.rotulo {
+  float: left;
+  color: var(--texto-3);
+  margin-right: 0.2rem;
+}
+.chave {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  min-height: 34px;
+  padding: 0 0.7rem;
+  border: 1px solid var(--linha-forte);
+  border-radius: 999px;
+  background: var(--placa);
+  cursor: pointer;
+  user-select: none;
+}
+.chave:has(input:checked) {
+  border-color: var(--destaque);
+  background: var(--destaque-suave);
+  color: var(--destaque-escuro);
+}
+.chave input {
+  accent-color: var(--destaque);
+}

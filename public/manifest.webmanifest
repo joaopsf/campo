@@ -1,0 +1,19 @@
+{
+  "name": "Campo · vistoria offline",
+  "short_name": "Campo",
+  "description": "Checklist de vistoria com fotos que funciona sem internet.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f4f2ee",
+  "theme_color": "#d9480f",
+  "lang": "pt-BR",
+  "icons": [
+    {
+      "src": "favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

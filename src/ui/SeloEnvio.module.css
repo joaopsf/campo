@@ -1,0 +1,24 @@
+.selo {
+  display: inline-block;
+  font-size: 0.75rem;
+  font-weight: 600;
+  padding: 0.15rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.nuvem {
+  background: var(--ok-suave);
+  color: var(--ok);
+}
+.fila {
+  background: var(--na-suave);
+  color: var(--texto-2);
+}
+.tentando {
+  background: #fff4db;
+  color: #9a6700;
+}
+.recusada {
+  background: var(--problema-suave);
+  color: var(--problema);
+}

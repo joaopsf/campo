@@ -1,0 +1,119 @@
+:root {
+  --fundo: #f4f2ee;
+  --placa: #ffffff;
+  --linha: #e2ddd5;
+  --linha-forte: #c9c2b6;
+  --texto: #1b1a18;
+  --texto-2: #4a4640;
+  --texto-3: #807a71;
+  --destaque: #d9480f;
+  --destaque-escuro: #b33a0a;
+  --destaque-suave: #fff0e8;
+  --ok: #2b8a3e;
+  --ok-suave: #e8f5eb;
+  --problema: #c92a2a;
+  --problema-suave: #fdecec;
+  --na: #6b6760;
+  --na-suave: #efede9;
+  --sans: system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --mono: ui-monospace, 'Cascadia Mono', Consolas, monospace;
+  --raio: 12px;
+  color-scheme: light;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font: 16px/1.5 var(--sans);
+  color: var(--texto);
+  background: var(--fundo);
+  -webkit-font-smoothing: antialiased;
+  -webkit-tap-highlight-color: transparent;
+}
+button,
+input,
+textarea,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+:focus-visible {
+  outline: 3px solid var(--destaque);
+  outline-offset: 2px;
+}
+a {
+  color: inherit;
+}
+
+.botao {
+  min-height: 44px;
+  padding: 0 1.1rem;
+  border-radius: 10px;
+  border: 1px solid var(--linha-forte);
+  background: var(--placa);
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.4rem;
+  text-decoration: none;
+}
+.botao:hover {
+  border-color: var(--texto-3);
+}
+.botao.primario {
+  background: var(--destaque);
+  border-color: var(--destaque);
+  color: #fff;
+}
+.botao.primario:hover {
+  background: var(--destaque-escuro);
+}
+.botao:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+.botao.pequeno {
+  min-height: 34px;
+  padding: 0 0.75rem;
+  font-size: 0.85rem;
+}
+.campo-texto {
+  width: 100%;
+  min-height: 44px;
+  padding: 0.55rem 0.8rem;
+  border: 1px solid var(--linha-forte);
+  border-radius: 10px;
+  background: var(--placa);
+}
+.campo-texto:focus {
+  outline: none;
+  border-color: var(--destaque);
+  box-shadow: 0 0 0 3px var(--destaque-suave);
+}
+.rotulo {
+  display: block;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--texto-2);
+  margin-bottom: 0.3rem;
+}
+.placa {
+  background: var(--placa);
+  border: 1px solid var(--linha);
+  border-radius: var(--raio);
+}
+.sr {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip: rect(0 0 0 0);
+  white-space: nowrap;
+}
