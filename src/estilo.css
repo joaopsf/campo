@@ -64,6 +64,11 @@ a {
   gap: 0.4rem;
   text-decoration: none;
 }
+.ico {
+  width: 1.1em;
+  height: 1.1em;
+  flex: none;
+}
 .botao:hover {
   border-color: var(--texto-3);
 }

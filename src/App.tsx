@@ -3,6 +3,7 @@ import { useRota } from './lib/ganchos'
 import css from './App.module.css'
 import { BarraRede } from './ui/BarraRede'
 import { GuiaRapido } from './ui/GuiaRapido'
+import { Icone } from './ui/Icone'
 import { Lista } from './ui/Lista'
 import { TelaVistoria } from './ui/TelaVistoria'
 
@@ -30,6 +31,7 @@ export default function App() {
             <span className={css.descricao}>vistoria que funciona sem internet</span>
             {!guiaAberto && (
               <button type="button" className={css.comoTestar} onClick={() => mostrarGuia(true)}>
+                <Icone nome="ajuda" />
                 Como testar
               </button>
             )}

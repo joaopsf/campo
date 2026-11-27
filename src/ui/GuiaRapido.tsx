@@ -1,4 +1,5 @@
 import css from './GuiaRapido.module.css'
+import { Icone } from './Icone'
 
 // Caixa "Teste em 1 minuto": diz pra quem chega pelo link o que o app faz e o que testar.
 // Quem decide se ela aparece é o App (lembra no aparelho e reabre pelo "Como testar").
@@ -19,8 +20,8 @@ export function GuiaRapido({ aoFechar }: { aoFechar: () => void }) {
           Em <b>Simular</b>, ligue <b>sem internet</b>.
         </li>
         <li>
-          Clique em <b>+ Nova vistoria</b>, escolha um modelo, responda alguns itens e adicione uma <b>📷 Foto</b> (no computador, escolha
-          uma imagem).
+          Clique em <b>Nova vistoria</b>, escolha um modelo, responda alguns itens e adicione uma <b>Foto</b> (no computador, escolha uma
+          imagem).
         </li>
         <li>
           Volte pra lista: a vistoria fica como <b>Salvo no aparelho</b> e a <b>Fila de envio</b> mostra o que está esperando.
@@ -34,6 +35,7 @@ export function GuiaRapido({ aoFechar }: { aoFechar: () => void }) {
         lá quando abrir de novo.
       </p>
       <button type="button" className="botao primario" onClick={aoFechar}>
+        <Icone nome="concluir" />
         Entendi
       </button>
     </section>

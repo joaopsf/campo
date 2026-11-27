@@ -2,6 +2,7 @@ import type { Operacao } from '../sync/fila'
 import { acoes, useEstado } from '../estado/loja'
 import { useAgora } from '../lib/ganchos'
 import css from './PainelFila.module.css'
+import { Icone } from './Icone'
 
 const hora = new Intl.DateTimeFormat('pt-BR', { timeStyle: 'medium', timeZone: 'America/Sao_Paulo' })
 
@@ -26,6 +27,7 @@ export function PainelFila() {
         <h2 id="titulo-fila">Fila de envio</h2>
         {fila.some((o) => !o.recusada) && (
           <button className="botao pequeno" onClick={() => void acoes.tentarAgora()}>
+            <Icone nome="enviar" />
             Tentar agora
           </button>
         )}
@@ -64,6 +66,7 @@ export function PainelFila() {
       )}
 
       <button className={css.recomecar} onClick={() => void acoes.recomecar()}>
+        <Icone nome="recomecar" />
         Apagar tudo e recomeçar a demonstração
       </button>
     </section>

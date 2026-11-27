@@ -3,6 +3,7 @@ import { MODELOS, progresso, type Modelo } from '../dominio/vistoria'
 import { acoes, useEstado } from '../estado/loja'
 import { irPara } from '../lib/ganchos'
 import css from './Lista.module.css'
+import { Icone } from './Icone'
 import { PainelFila } from './PainelFila'
 import { SeloEnvio } from './SeloEnvio'
 
@@ -23,7 +24,8 @@ export function Lista() {
         <div className={css.cabeca}>
           <h1>Vistorias</h1>
           <button className="botao primario" onClick={() => setEscolhendo((x) => !x)} aria-expanded={escolhendo}>
-            + Nova vistoria
+            <Icone nome="mais" />
+            Nova vistoria
           </button>
         </div>
 

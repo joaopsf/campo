@@ -4,6 +4,9 @@
 }
 .voltar {
   justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.2rem;
   font-size: 0.9rem;
   font-weight: 600;
   text-decoration: none;

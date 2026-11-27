@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { pendencias, progresso } from '../dominio/vistoria'
 import { acoes, useEstado } from '../estado/loja'
 import css from './TelaVistoria.module.css'
+import { Icone } from './Icone'
 import { ItemChecklist } from './ItemChecklist'
 import { SeloEnvio } from './SeloEnvio'
 
@@ -33,7 +34,8 @@ export function TelaVistoria({ id }: { id: string }) {
   return (
     <article className={css.tela}>
       <a href="#/" className={css.voltar}>
-        ← Vistorias
+        <Icone nome="voltar" />
+        Vistorias
       </a>
 
       <header className={`placa ${css.cabeca}`}>
@@ -97,6 +99,7 @@ export function TelaVistoria({ id }: { id: string }) {
             </ul>
           )}
           <button className="botao primario" onClick={concluir}>
+            <Icone nome="concluir" />
             Concluir vistoria
           </button>
         </footer>

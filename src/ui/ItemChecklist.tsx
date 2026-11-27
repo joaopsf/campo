@@ -2,6 +2,7 @@ import { useId, useState } from 'react'
 import type { Item, Resposta } from '../dominio/vistoria'
 import { useFotoUrl } from '../lib/ganchos'
 import css from './ItemChecklist.module.css'
+import { Icone } from './Icone'
 
 const OPCOES: { valor: Resposta; rotulo: string }[] = [
   { valor: 'ok', rotulo: 'OK' },
@@ -91,7 +92,8 @@ export function ItemChecklist({ item, numero, travado, onResponder, onFoto, onRe
                 className="sr"
                 onChange={(e) => void escolherFotos(e.target.files)}
               />
-              {enviando ? 'Guardando…' : '📷 Foto'}
+              <Icone nome="foto" />
+              {enviando ? 'Guardando…' : 'Foto'}
             </label>
           )}
         </div>

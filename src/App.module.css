@@ -36,6 +36,9 @@
 }
 .comoTestar {
   margin-left: auto;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
   min-height: 36px;
   border: 1px solid var(--linha-forte);
   background: var(--placa);
